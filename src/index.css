@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #020617;
+  --color-surface: #162130;
+  --color-elevated: #222b3c;
+  --color-accent: #39ff14;
+  --color-border: #2d3449;
+  --color-text-primary: #eafadf;
+  --color-text-body: #c8d6e0;
+  --color-text-secondary: #a3b4c4;
+  --color-text-tertiary: #baccb0;
+  --font-sans: "Inter", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-text-primary font-sans antialiased;
+    background-image:
+      radial-gradient(ellipse 90% 60% at 50% -15%, rgba(57, 255, 20, 0.14), transparent 55%),
+      radial-gradient(ellipse 70% 50% at 0% 80%, rgba(57, 255, 20, 0.06), transparent 50%),
+      radial-gradient(ellipse 65% 45% at 100% 90%, rgba(45, 52, 73, 0.55), transparent 55%),
+      radial-gradient(ellipse 50% 35% at 80% 10%, rgba(34, 43, 60, 0.8), transparent 60%);
+    min-height: 100svh;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
