@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useState } from 'react'
 import { createPortal } from 'react-dom'
+import { getLenis } from '../lib/lenis'
 
 type ImageGalleryProps = {
   images: string[]
@@ -74,10 +75,12 @@ export function ImageGallery({ images, alt }: ImageGalleryProps) {
     }
 
     document.body.style.overflow = 'hidden'
+    getLenis()?.stop()
     window.addEventListener('keydown', onKeyDown)
 
     return () => {
       document.body.style.overflow = ''
+      getLenis()?.start()
       window.removeEventListener('keydown', onKeyDown)
     }
   }, [closeLightbox, goNext, goPrev, hasMultiple, isLightboxOpen])
@@ -90,7 +93,7 @@ export function ImageGallery({ images, alt }: ImageGalleryProps) {
     <>
       <figure
         key={images.join('|')}
-        className="group relative aspect-video w-full overflow-hidden rounded-lg border border-border bg-elevated"
+        className="group relative aspect-video w-full overflow-hidden rounded-lg border border-border bg-elevated lg:aspect-[3/2]"
       >
         <button
           type="button"

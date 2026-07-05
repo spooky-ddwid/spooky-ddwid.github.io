@@ -1,18 +1,22 @@
 import { CursorGlow } from './components/CursorGlow'
 import { Hero } from './components/Hero'
-import { ProjectGrid } from './components/ProjectGrid'
+import { Outro } from './components/Outro'
+import { ProjectShowcase } from './components/ProjectShowcase'
 import { SiteFooter } from './components/SiteFooter'
 import { SiteHeader } from './components/SiteHeader'
+import { SmoothScroll } from './components/SmoothScroll'
 
 export default function App() {
   return (
     <>
+      <SmoothScroll />
       <CursorGlow />
+      <SiteHeader />
       <div className="relative z-10 flex min-h-svh flex-col">
-        <SiteHeader />
-        <main className="mx-auto w-full max-w-6xl flex-1 px-4 sm:px-6 lg:px-8">
+        <main className="flex-1">
           <Hero />
-          <ProjectGrid />
+          <ProjectShowcase />
+          <Outro />
         </main>
         <SiteFooter />
       </div>

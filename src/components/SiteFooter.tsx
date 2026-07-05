@@ -4,9 +4,9 @@ export function SiteFooter() {
   return (
     <footer
       id="bottom"
-      className="mt-16 border-t border-border/60 bg-surface/40 sm:mt-24"
+      className="relative z-10 border-t border-border/60 bg-background"
     >
-      <div className="mx-auto flex max-w-6xl flex-col items-center gap-4 px-4 py-10 text-center sm:flex-row sm:justify-between sm:px-6 sm:py-12 sm:text-left lg:px-8">
+      <div className="mx-auto flex max-w-7xl flex-col items-center gap-4 px-4 py-8 text-center sm:flex-row sm:justify-between sm:px-6 sm:text-left lg:px-10">
         <p className="text-sm text-text-secondary">
           © {year} Dawid — Project Showcase
         </p>
@@ -24,7 +24,7 @@ export function SiteFooter() {
             href="#top"
             className="text-sm text-text-secondary transition-colors hover:text-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50"
           >
-            Back to top
+            Wróć na górę
           </a>
         </div>
       </div>

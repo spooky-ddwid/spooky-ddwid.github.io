@@ -3,7 +3,7 @@ import type { Project } from '../types/project'
 export const projects: Project[] = [
   {
     id: 'evosal',
-    title: 'EvoSal - B2B E-commerce & Brand Landing Page',
+    title: 'EvoSal — strona firmowa ze sprzedażą B2B',
     description:
       'Nowoczesna strona wizerunkowa i system dystrybucji dla marki tabletek solnych. Optymalizacja pod kątem klientów biznesowych i logistyki hurtowej.',
     links: [
@@ -16,9 +16,9 @@ export const projects: Project[] = [
   },
   {
     id: 'github-academic',
-    title: 'Academic & Software Architecture Repositories',
+    title: 'Projekty akademickie',
     description:
-      'Centralne repozytorium zawierające projekty akademickie, w tym zaawansowane modelowanie systemów, diagramy klas oraz implementacje wzorców projektowych.',
+      'Repozytorium zawierające projekty akademickie — głównie C# i .NET.',
     links: [
       {
         label: 'Zobacz profil GitHub',
@@ -29,7 +29,7 @@ export const projects: Project[] = [
   },
   {
     id: 'moneylends',
-    title: 'MoneyLends - FinTech App with AI Integration',
+    title: 'MoneyLends — aplikacja finansowa z AI',
     description:
       'Prywatna aplikacja finansowa wspomagana sztuczną inteligencją, służąca do zarządzania rozliczeniami i optymalizacji przepływów finansowych.',
     links: [
@@ -47,7 +47,7 @@ export const projects: Project[] = [
   },
   {
     id: 'youtube-timestamp',
-    title: 'YouTube Comments Timestamp Rework',
+    title: 'Wtyczka do YouTube — znaczniki czasu w komentarzach',
     description:
       'Autorska wtyczka optymalizująca nawigację po materiałach wideo poprzez dynamiczne renderowanie i strukturyzację komentarzy zawierających znaczniki czasu.',
     links: [
@@ -60,7 +60,7 @@ export const projects: Project[] = [
   },
   {
     id: 'ai-research',
-    title: 'Autonomous Agent Training & Edge AI Systems',
+    title: 'Projekty badawcze AI — agenty RL i analiza obrazu',
     description:
       'Dwa niezależne projekty badawcze oparte na sztucznej inteligencji: (1) Trenowanie modeli RL (Reinforcement Learning) do automatycznego przechodzenia gier mobilnych na podstawie symulacji ludzkich zachowań. (2) Inteligentny system wideorejestracji i analizy ruchu w czasie rzeczywistym. Wykorzystuje zaawansowane modele YOLO do precyzyjnej detekcji obiektów/pojazdów specjalnych oraz sieć LPRnet do automatycznego rozpoznawania i odczytu tablic rejestracyjnych na urządzeniach typu Edge.',
   },
